@@ -1,0 +1,14 @@
+{
+    "@@locale": "es",
+    "language": "Idioma",
+    "english": "Inglés",
+    "arabic": "Árabe",
+    "spanish": "Español",
+    "theme": "Tema",
+    "dark": "Oscuro",
+    "light": "Claro",
+    "home": "Inicio",
+    "map": "Mapa",
+    "favorite": "Favorito",
+    "profile": "Perfil"
+}

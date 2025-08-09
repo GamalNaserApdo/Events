@@ -1,0 +1,3 @@
+arb-dir: lib/l10n    #hena pykol in fe fodler lib make folder called l10n(localizatiuin) 3ashan yshel files of trasnlation 
+template-arb-file: app_en.arb  #  da el  7ykon shael el trasnlation el 5asa pe el en 
+output-localization-file: app_localizations.dart   # will contain the code will generate 
